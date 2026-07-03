@@ -1,4 +1,5 @@
- ![Uploading 吉祥勇士心logo设计.png…]()
+<img width="2048" height="1284" alt="吉祥勇士心logo设计" src="https://github.com/user-attachments/assets/078bfd93-905f-4735-adf4-cda18571b292" />
+
 
 
 「吉祥勇士心」是专为佛学研究者、藏语 / 梵语学习者、宗教学术从业者设计的专业 Skill，整合四大核心能力：藏文文献数字化（OCR + 翻译）、藏语系统学习、梵语语法与文献研读、全球佛学 / 藏学 / 敦煌学论文追踪。
